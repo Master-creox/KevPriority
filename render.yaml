@@ -1,0 +1,9 @@
+services:
+  - type: web
+    name: kevpriority
+    env: python
+    plan: free
+    region: singapore
+    buildCommand: echo "standard library only, nothing to install"
+    startCommand: python web_app.py
+    healthCheckPath: /health
